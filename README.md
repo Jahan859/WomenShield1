@@ -32,6 +32,7 @@ Women Shield is a web-based personal safety platform designed to support users t
 WomenShield1/
 │
 ├── README.md
+├── .gitignore
 │
 └── WomenShield_Project_final/
     ├── ai/
