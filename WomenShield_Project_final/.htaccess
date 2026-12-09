@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^(config\.php|common\.php|database\.sql|composer\.(json|lock)|worker\.php|README\.md)$">
+Require all denied
+</FilesMatch>
